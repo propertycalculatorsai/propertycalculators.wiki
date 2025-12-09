@@ -1,7 +1,5 @@
 # Welcome to the propertycalculators wiki!
 
-
-
 ## The Complete Guide to Property Investment Analysis: How UK Developers, Landlords and Investors Are Using Digital Calculators to Maximise Returns
 
 The UK property market presents extraordinary opportunities for those who can accurately assess risk and return. Whether you're a seasoned developer evaluating a ground-up construction project, a landlord expanding your buy-to-let portfolio, or an investor seeking value-add opportunities, success ultimately hinges on one critical factor: the quality of your financial analysis.
@@ -135,5 +133,12 @@ Platforms like [PropertyCalculators.ai](https://propertycalculators.ai/) democra
 
 The most successful property investors share a common characteristic: they make decisions based on numbers rather than emotion. In a market where margins can be tight and mistakes costly, calculator-based analysis isn't just helpful – it's essential.
 For developers appraising their next project, landlords expanding their portfolios, or investors seeking their first property acquisition, these analytical tools provide the foundation for informed, profitable decision-making. The question isn't whether to use such tools, but how quickly you can integrate them into your investment process.
+
+##Our Podcasts
+[Property Calculators with Transistor Podcasts](https://feeds.transistor.fm/property-calculators)
+[Property Calculators on Spotify](https://open.spotify.com/show/6OWGOqJPpmXNeqviZrSrtuurl) 
+[Property Calculators on Deezer](https://www.deezer.com/show/1002434562)
+[Property Calculators on Amazon Podcasts](https://music.amazon.com/podcasts/0dd2d8de-755f-429b-9bd2-79e2ba5b034f) 
+[Property Calculators Podcast](https://pca.st/hy79e8lx)
 
 Ready to analyse your next property opportunity? Visit [PropertyCalculators.ai](https://propertycalculators.ai/) to access the full suite of UK property investment calculators.
